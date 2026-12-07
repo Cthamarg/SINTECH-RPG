@@ -1,99 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cronometro</title>
-    <style>
-        body {
-            margin: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            position: relative;
-        }
-        #background-video {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            opacity: 0.9; /* Opacidade de 30% para o vídeo */
-        }
-        #timer-container {
-            text-align: center;
-            background-color: rgba(0, 0, 0, 0.5); /* Fundo do cronômetro com 50% de opacidade */
-            padding: 20px;
-            border-radius: 10px;
-            opacity: 0.9;
-        }
-        #timer {
-            font-size: 36px;
-            color: white;
-        }
-        #link-container {
-            margin-top: 20px;
-        }
-        #end-link {
-            font-size: 24px;
-            color: white;
-            text-decoration: underline;
-            display: none; /* Inicialmente oculto */
-        }
-    </style>
-</head>
-<body>
-    <video id="background-video" autoplay loop muted>
-        <source src="assets/img/wrath.mp4" type="video/mp4">
-        Seu navegador não suporta o elemento de vídeo.
-    </video>
-    <div id="timer-container">
-        <div id="timer">973 anos, 973 horas, 973 minutos, 973 segundos</div>
-        <div id="link-container">
-            <a id="end-link" href="https://drive.google.com/file/d/1NwGnaqkx03tHGsQ_kMkBS1NABdd-UuLK/view?usp=sharing">Boa Leitura</a>
-        </div>
-    </div>
-
-    <script>
-        function countdown() {
-            const timerElement = document.getElementById("timer");
-            const linkElement = document.getElementById("end-link");
-            let yearsLeft = 973;
-            let hoursLeft = 973;
-            let minutesLeft = 973;
-            let secondsLeft = 973;
-
-            const countdownInterval = setInterval(() => {
-                if (yearsLeft <= 0 && hoursLeft <= 0 && minutesLeft <= 0 && secondsLeft <= 0) {
-                    clearInterval(countdownInterval);
-                    timerElement.textContent = "Hora do Contrato!";
-                    linkElement.style.display = "block"; // Mostra o link quando o tempo acaba
-                } else {
-                    timerElement.textContent = `${yearsLeft} anos, ${hoursLeft} horas, ${minutesLeft} minutos, ${secondsLeft} segundos`;
-                    
-                    if (secondsLeft === 0) {
-                        secondsLeft = 59;
-                        if (minutesLeft === 0) {
-                            minutesLeft = 59;
-                            if (hoursLeft === 0) {
-                                hoursLeft = 23;
-                                yearsLeft--;
-                            } else {
-                                hoursLeft--;
-                            }
-                        } else {
-                            minutesLeft--;
-                        }
-                    } else {
-                        secondsLeft--;
-                    }
-                }
-            }, 1000); // 1000ms = 1 segundo
-        }
-
-        window.onload = countdown;
-    </script>
-</body>
-</html>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Uma contagem de longa duração preservada ao lado de um registro de vídeo."><meta name="theme-color" content="#0d0505">
+<title>Cronômetro 973 · SINTECH</title><link rel="icon" href="../assets/icone.png">
+<link rel="stylesheet" href="../assets/sintech.css"><script src="../assets/sintech.js" defer></script>
+</head><body data-root="../">
+<canvas class="crt-rain" data-rain aria-hidden="true"></canvas>
+<div class="machine"><a class="skip" href="#principal">Ir para o conteúdo</a>
+    <header class="top"><div class="machine-bar"><a href="../index.html">SINTECH / INFRANET</a><span>TTY-01 <b>■</b> ONLINE</span></div>
+    <nav class="nav" aria-label="Principal"><span aria-hidden="true">C:\SINTECH&gt;</span><a aria-label="Terminal" href="../index.html">[C:\]</a><a aria-label="Arquivos" href="../arquivo.html" aria-current="page">[DIR]</a><a aria-label="Atlas" href="../atlas.html">[ATLAS]</a><a aria-label="Investigações" href="../investigacoes.html">[CASOS]</a><a aria-label="Caderno" href="../caderno.html">[LOG]</a></nav></header>
+<main id="principal"><section class="subhero"><div class="wrap"><div class="breadcrumbs"><a href="../arquivo.html">[..] Arquivos</a></div>
+    <p class="command-line"><span class="prompt">C:\SINTECH&gt;</span> TYPE DEM-973</p>
+    <p class="eyebrow">DEM-973 / Sistemas</p><h1>Cronômetro 973</h1><p>Uma contagem de longa duração preservada ao lado de um registro de vídeo.</p>
+    </div></section><div class="wrap section"><div class="main-grid"><article class="article"><video controls playsinline preload="none" src="../assets/acervo/wrath.webm" poster="../assets/acervo/wrath.webp"></video>
+        <h2>Contagem para o contrato</h2><pre data-countdown>973 anos, 973 horas, 973 minutos, 973 segundos</pre>
+        <p><a href="https://drive.google.com/file/d/1NwGnaqkx03tHGsQ_kMkBS1NABdd-UuLK/view?usp=sharing">Abrir a leitura original</a></p></article><aside class="side" aria-label="Dados do registro"><div class="side-box"><span class="file-id">DEM-973</span><h2>Ficha do arquivo</h2>
+    <dl><div><dt>Categoria</dt><dd>Sistemas</dd></div><div><dt>Região</dt><dd>Demonlarium</dd></div>
+    <div><dt>Origem</dt><dd>Acervo original</dd></div></dl><button type="button" class="save" data-save="cronometro" aria-pressed="false">Guardar no caderno</button></div></aside></div><section class="related"><h2>Arquivos relacionados</h2><div class="record-list"><article class="record-row"><div><span class="file-id">LEG-973 · Documentos</span>
+    <h3><a href="../resultados/973.html">Fragmentos do Passado</a></h3><p>Uma despedida carrega lembranças de Alxy, Genesis e Mayer.</p></div></article><article class="record-row"><div><span class="file-id">DEM-101 · Sistemas</span>
+    <h3><a href="../resultados_site2/REDE%20ALICIA.html">Rede A.L.I.C.IA</a></h3><p>Comunicações, documentos e diários do Demonlarium em um arquivo associado.</p></div></article><article class="record-row"><div><span class="file-id">BRY-PDF · Documentos</span>
+    <h3><a href="../arquivos/livro-brayfog.html">Livro de Brayfog</a></h3><p>Fac-símile do Demonlarium, com 107 páginas digitalizadas, grafemas e marcas numéricas.</p></div></article></div></section></div></main>
+<footer class="foot"><div class="foot-inner">
+    <span>SINTECH V1.0 / RPG</span><span><a href="../cronologia.html">[CRONOLOGIA]</a> <a href="../index.html">[TERMINAL]</a></span>
+    </div></footer></div>
+</body></html>

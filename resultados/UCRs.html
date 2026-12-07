@@ -1,174 +1,26 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[A.S.T.R.A] - Relatórios de Contato Não Confirmados</title>
-  <style>
-    /* -------- RESET -------- */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Os contatos que a A.S.T.R.A. ainda não reconhece como confirmados."><meta name="theme-color" content="#0d0505">
+<title>Relatórios de Contato UCR · SINTECH</title><link rel="icon" href="../assets/icone.png">
+<link rel="stylesheet" href="../assets/sintech.css"><script src="../assets/sintech.js" defer></script>
+</head><body data-root="../">
+<canvas class="crt-rain" data-rain aria-hidden="true"></canvas>
+<div class="machine"><a class="skip" href="#principal">Ir para o conteúdo</a>
+    <header class="top"><div class="machine-bar"><a href="../index.html">SINTECH / INFRANET</a><span>TTY-01 <b>■</b> ONLINE</span></div>
+    <nav class="nav" aria-label="Principal"><span aria-hidden="true">C:\SINTECH&gt;</span><a aria-label="Terminal" href="../index.html">[C:\]</a><a aria-label="Arquivos" href="../arquivo.html" aria-current="page">[DIR]</a><a aria-label="Atlas" href="../atlas.html">[ATLAS]</a><a aria-label="Investigações" href="../investigacoes.html">[CASOS]</a><a aria-label="Caderno" href="../caderno.html">[LOG]</a></nav></header>
+<main id="principal"><section class="subhero"><div class="wrap"><div class="breadcrumbs"><a href="../arquivo.html">[..] Arquivos</a></div>
+    <p class="command-line"><span class="prompt">C:\SINTECH&gt;</span> TYPE AST-UCR</p>
+    <p class="eyebrow">AST-UCR / Anomalias</p><h1>Relatórios de Contato UCR</h1><p>Os contatos que a A.S.T.R.A. ainda não reconhece como confirmados.</p>
+    </div></section><div class="wrap section"><div class="main-grid"><article class="article">
+  
+  <div></div>
 
-    /* -------- CONFIGURAÇÕES GERAIS -------- */
-    html, body {
-      width: 100%;
-      height: 100%;
-      background: #000; /* Fundo preto */
-      color: #78F443;   /* Verde neon estilo Fallout */
-      font-family: 'Courier New', monospace;
-      overflow: hidden; /* Remove barras de rolagem */
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
+  
+  <div>
+    <h2>A.S.T.R.A - Relatórios de Contato Não Confirmados</h2>
 
-    /* -------- CONTAINER PRINCIPAL -------- */
-    .container {
-      width: 90%;
-      max-width: 1000px;
-      height: 90%;
-      padding: 20px;
-      background: radial-gradient(circle at center, rgba(120, 244, 67, 0.1), transparent 80%);
-      border: 2px solid #78F443;
-      box-shadow: 0 0 20px #78F443;
-      overflow-y: auto; /* Permite rolagem personalizada */
-      position: relative;
-    }
-
-    /* -------- SCROLLBAR PERSONALIZADO -------- */
-    .container::-webkit-scrollbar {
-      width: 8px;
-    }
-    .container::-webkit-scrollbar-track {
-      background: #003300;
-    }
-    .container::-webkit-scrollbar-thumb {
-      background: #78F443;
-      border-radius: 4px;
-    }
-    .container::-webkit-scrollbar-thumb:hover {
-      background: #98ff70;
-    }
-
-    /* -------- TÍTULO PRINCIPAL -------- */
-    .main-title {
-      font-size: 2rem;
-      text-align: center;
-      margin-bottom: 20px;
-      text-shadow: 0 0 5px #78F443;
-      animation: glitch 1.5s infinite alternate;
-    }
-
-    @keyframes glitch {
-      0% { text-shadow: 1px 1px 2px #78F443, -1px -1px 2px #00ff00; }
-      50% { text-shadow: -2px -2px 3px #78F443, 2px -1px 3px #00ff00; }
-      100% { text-shadow: 2px -2px 3px #78F443, -1px 2px 3px #00ff00; }
-    }
-
-    /* -------- SEÇÕES DE TEXTO -------- */
-    section {
-      margin-bottom: 20px;
-    }
-
-    section h2 {
-      font-size: 1.4rem;
-      border-bottom: 1px dashed #78F443;
-      padding-bottom: 5px;
-      margin-bottom: 10px;
-      text-transform: uppercase;
-      text-shadow: 0 0 4px #78F443;
-    }
-
-    section p {
-      line-height: 1.8;
-      margin-bottom: 10px;
-      text-align: justify;
-      text-shadow: 0 0 2px #78F443;
-    }
-
-    /* -------- MENSAGENS DE ALERTA -------- */
-    .alert {
-      padding: 10px;
-      border: 1px dashed #ff0000;
-      margin-bottom: 20px;
-      color: #ff0000;
-      text-shadow: 0 0 4px #ff0000;
-    }
-
-    /* -------- SEÇÕES CENSURADAS -------- */
-    .censored-section {
-      margin-bottom: 20px;
-      padding: 10px;
-      border: 1px dashed #78F443;
-      animation: corruptEffect 0.2s infinite;
-    }
-
-    @keyframes corruptEffect {
-      0%, 100% { transform: none; }
-      50% { transform: translateX(2px) translateY(-1px) skewX(-1deg); }
-    }
-
-    .censored-text {
-      background: repeating-linear-gradient(
-        90deg,
-        #000 0,
-        #000 10px,
-        #78F443 10px,
-        #78F443 20px
-      );
-      color: transparent;
-      background-clip: text;
-      -webkit-background-clip: text;
-      font-weight: bold;
-    }
-
-    /* -------- SCANLINES (EFEITO CRT) -------- */
-    .scanlines {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      background: linear-gradient(rgba(120,244,67,0.05) 50%, transparent 50%);
-      background-size: 100% 3px;
-      z-index: 9999;
-      animation: flicker 0.1s steps(1) infinite;
-    }
-
-    @keyframes flicker {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.95; }
-    }
-
-    /* -------- RESPONSIVIDADE -------- */
-    @media (max-width: 768px) {
-      .main-title {
-        font-size: 1.6rem;
-      }
-
-      section h2 {
-        font-size: 1.2rem;
-      }
-
-      section p {
-        font-size: 0.9rem;
-      }
-    }
-  </style>
-</head>
-<body>
-  <!-- Overlay de Scanlines -->
-  <div class="scanlines"></div>
-
-  <!-- Container Principal -->
-  <div class="container">
-    <h1 class="main-title">A.S.T.R.A - Relatórios de Contato Não Confirmados</h1>
-
-    <!-- Introdução -->
+    
     <section>
       <h2>Descrição Geral</h2>
       <p>Os **Unconfirmed Contact Reports (UCRs)** são relatos de encontros com entidades que escapam à categorização 
@@ -176,7 +28,7 @@
       nossos bancos de dados. Em razão de suas características únicas, permanecem como anomalias não resolvidas.</p>
     </section>
 
-    <!-- Evento 1 -->
+    
     <section>
       <h2>Caso 1: A Sombra do Distrito 7</h2>
       <p><strong>Descrição:</strong> Figura alta e encapuzada observada no Setor 7-B. Sistemas de monitoramento 
@@ -184,12 +36,12 @@
       <p><strong>Status:</strong> Monitoramento ativo. Nenhuma evidência concreta até o momento.</p>
     </section>
 
-    <!-- Censurado -->
-    <div class="censored-section">
-      <p class="censored-text">*** DADOS RESTRITOS - ACESSO NEGADO ***</p>
+    
+    <div>
+      <p>*** DADOS RESTRITOS - ACESSO NEGADO ***</p>
     </div>
 
-    <!-- Evento 2 -->
+    
     <section>
       <h2>Caso 2: A Voz Sem Frequência</h2>
       <p><strong>Descrição:</strong> Técnicos no Subnível 5 relataram ouvir vozes sussurrantes durante a manutenção. 
@@ -197,10 +49,18 @@
       <p><strong>Status:</strong> Área isolada. Investigações futuras planejadas.</p>
     </section>
 
-    <!-- Mensagem de Alerta da A.S.T.R.A -->
-    <div class="alert">
+    
+    <div>
       ALERTA: ESTES RELATÓRIOS NÃO POSSUEM VALIDAÇÃO OFICIAL. PROSEGUIR COM CAUTELA.
     </div>
   </div>
-</body>
-</html>
+</article><aside class="side" aria-label="Dados do registro"><div class="side-box"><span class="file-id">AST-UCR</span><h2>Ficha do arquivo</h2>
+    <dl><div><dt>Categoria</dt><dd>Anomalias</dd></div><div><dt>Região</dt><dd>New Eden</dd></div>
+    <div><dt>Origem</dt><dd>Acervo original</dd></div></dl><button type="button" class="save" data-save="ucrs" aria-pressed="false">Guardar no caderno</button></div></aside></div><section class="related"><h2>Arquivos relacionados</h2><div class="record-list"><article class="record-row"><div><span class="file-id">AST-07B · Anomalias</span>
+    <h3><a href="../arquivos/sombra-do-distrito.html">Sombra do Distrito 7</a></h3><p>Uma silhueta do setor 7-B deixa marcas sonoras em câmeras sem microfone.</p></div></article><article class="record-row"><div><span class="file-id">BRY-005 · Anomalias</span>
+    <h3><a href="../arquivos/voz-sem-frequencia.html">A Voz sem Frequência</a></h3><p>As cópias de um contato do subnível 5 discordam sobre a identidade de quem escutou.</p></div></article><article class="record-row"><div><span class="file-id">BRY-001 · Anomalias</span>
+    <h3><a href="../resultados/brayfog.html">Anomalia Brayfog</a></h3><p>Relatório sobre um contato cósmico que o arquivo ainda não consegue classificar.</p></div></article></div></section></div></main>
+<footer class="foot"><div class="foot-inner">
+    <span>SINTECH V1.0 / RPG</span><span><a href="../cronologia.html">[CRONOLOGIA]</a> <a href="../index.html">[TERMINAL]</a></span>
+    </div></footer></div>
+</body></html>

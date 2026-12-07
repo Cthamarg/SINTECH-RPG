@@ -1,116 +1,21 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Documento Secreto - NEXUS-9</title>
-<style>
-    @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
-
-    :root {
-        --primary-color: #00ff00;
-        --secondary-color: #003300;
-        --background-color: #000000;
-        --text-color: #ccffcc;
-    }
-
-    body, html {
-        margin: 0;
-        padding: 0;
-        height: 100%;
-        background-color: var(--background-color);
-        color: var(--text-color);
-        font-family: 'Share Tech Mono', monospace;
-        overflow: hidden;
-    }
-
-    .container {
-        display: flex;
-        flex-direction: column;
-        height: 100vh;
-        padding: 20px;
-        box-sizing: border-box;
-        background: 
-            linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.3) 100%),
-            url('') no-repeat center center fixed;
-        background-size: cover;
-    }
-
-    .header {
-        text-align: center;
-        margin-bottom: 20px;
-    }
-
-    .logo {
-        font-size: 1.5em;
-        color: var(--primary-color);
-        text-shadow: 0 0 10px var(--primary-color);
-        animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-        0% { text-shadow: 0 0 10px var(--primary-color); }
-        50% { text-shadow: 0 0 20px var(--primary-color), 0 0 30px var(--primary-color); }
-        100% { text-shadow: 0 0 10px var(--primary-color); }
-    }
-
-    .content {
-        flex: 1;
-        overflow-y: auto;
-        padding: 20px;
-        background-color: rgba(0, 0, 0, 0.7);
-        border: 1px solid var(--primary-color);
-        box-shadow: 0 0 20px var(--primary-color);
-    }
-
-    .content::-webkit-scrollbar {
-        width: 10px;
-    }
-
-    .content::-webkit-scrollbar-track {
-        background: var(--secondary-color);
-    }
-
-    .content::-webkit-scrollbar-thumb {
-        background: var(--primary-color);
-    }
-
-    h1, h2 {
-        color: var(--primary-color);
-        margin-bottom: 15px;
-    }
-
-    p {
-        margin-bottom: 15px;
-        line-height: 1.6;
-    }
-
-    .highlight {
-        color: var(--primary-color);
-        font-weight: bold;
-    }
-
-    .footer {
-        text-align: center;
-        padding: 10px;
-        color: var(--secondary-color);
-        font-size: 0.8em;
-    }
-
-    @media (max-width: 768px) {
-        .container {
-            padding: 10px;
-        }
-        .content {
-            padding: 10px;
-        }
-    }
-</style>
-</head>
-<body>
-<div class="container">
-    <div class="header">
-        <pre class="logo">
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A instalação penitenciária orbital e suas missões de descida à Terra."><meta name="theme-color" content="#0d0505">
+<title>NEXUS-9 · SINTECH</title><link rel="icon" href="../assets/icone.png">
+<link rel="stylesheet" href="../assets/sintech.css"><script src="../assets/sintech.js" defer></script>
+</head><body data-root="../">
+<canvas class="crt-rain" data-rain aria-hidden="true"></canvas>
+<div class="machine"><a class="skip" href="#principal">Ir para o conteúdo</a>
+    <header class="top"><div class="machine-bar"><a href="../index.html">SINTECH / INFRANET</a><span>TTY-01 <b>■</b> ONLINE</span></div>
+    <nav class="nav" aria-label="Principal"><span aria-hidden="true">C:\SINTECH&gt;</span><a aria-label="Terminal" href="../index.html">[C:\]</a><a aria-label="Arquivos" href="../arquivo.html" aria-current="page">[DIR]</a><a aria-label="Atlas" href="../atlas.html">[ATLAS]</a><a aria-label="Investigações" href="../investigacoes.html">[CASOS]</a><a aria-label="Caderno" href="../caderno.html">[LOG]</a></nav></header>
+<main id="principal"><section class="subhero"><div class="wrap"><div class="breadcrumbs"><a href="../arquivo.html">[..] Arquivos</a></div>
+    <p class="command-line"><span class="prompt">C:\SINTECH&gt;</span> TYPE ORB-009A</p>
+    <p class="eyebrow">ORB-009A / Locais</p><h1>NEXUS-9</h1><p>A instalação penitenciária orbital e suas missões de descida à Terra.</p>
+    </div></section><div class="wrap section"><div class="main-grid"><article class="article">
+<div>
+    <div>
+        <pre class="diagram" tabindex="0">
 ██████╗░░█████╗░███╗░░░███╗███████╗██████╗░██╗░░░██╗██╗███████╗██████╗░
 ██╔══██╗██╔══██╗████╗░████║██╔════╝██╔══██╗██║░░░██║██║██╔════╝██╔══██╗
 ██║░░██║██║░░██║██╔████╔██║█████╗░░██████╔╝██║░░░██║██║█████╗░░██████╔╝
@@ -119,11 +24,11 @@
 ╚═════╝░░╚════╝░╚═╝░░░░░╚═╝╚══════╝╚═╝░░╚═╝░╚═════╝░╚═╝╚══════╝╚═╝░░╚═╝
         </pre>
     </div>
-    <div class="content">
-        <h1>NEXUS-9: Relatório de Campo</h1>
-        <p><span class="highlight">Classificação:</span> Confidencial</p>
-        <p><span class="highlight">Autor:</span> Comandante da Operação NEXUS-9</p>
-        <p><span class="highlight">Data:</span> [21/07/2723]</p>
+    <div>
+        <h2>NEXUS-9: Relatório de Campo</h2>
+        <p><span>Classificação:</span> Confidencial</p>
+        <p><span>Autor:</span> Comandante da Operação NEXUS-9</p>
+        <p><span>Data:</span> [21/07/2723]</p>
 
         <h2>Objetivo da Operação:</h2>
         <p>A Operação NEXUS-9, conduzida pelo grupo NEXUS, visa estabelecer e manter uma instalação penitenciária espacial de alta segurança para o estudo do comportamento humano e a realização de experimentos em ambiente terrestre. A principal função da NEXUS é enviar indivíduos selecionados da prisão espacial para a Terra, a fim de observar suas interações e reações ao ambiente terrestre.</p>
@@ -142,9 +47,17 @@
         <h2>Conclusão:</h2>
         <p>A Operação NEXUS-9 representa um passo significativo no avanço da pesquisa científica e da segurança penitenciária. A NEXUS está comprometida em continuar explorando os limites do conhecimento humano por meio de experimentos controlados e éticos na NEXUS. Esta instalação continua sendo uma ferramenta vital para a compreensão do comportamento humano e a busca pela excelência na segurança e no controle de prisioneiros.</p>
     </div>
-    <div class="footer">
+    <div>
         NEXUS-9 © 2723 | Todos os direitos reservados
     </div>
 </div>
-</body>
-</html>
+</article><aside class="side" aria-label="Dados do registro"><div class="side-box"><span class="file-id">ORB-009A</span><h2>Ficha do arquivo</h2>
+    <dl><div><dt>Categoria</dt><dd>Locais</dd></div><div><dt>Região</dt><dd>Órbita</dd></div>
+    <div><dt>Origem</dt><dd>Acervo original</dd></div></dl><button type="button" class="save" data-save="nexus-9" aria-pressed="false">Guardar no caderno</button></div></aside></div><section class="related"><h2>Arquivos relacionados</h2><div class="record-list"><article class="record-row"><div><span class="file-id">ORB-024 · Locais</span>
+    <h3><a href="../arquivos/pavilhao-de-retorno.html">Pavilhão de Retorno</a></h3><p>A mesma maca espera todas as cápsulas que voltam ao NEXUS-9.</p></div></article><article class="record-row"><div><span class="file-id">ORB-031 · Incidentes</span>
+    <h3><a href="../arquivos/mare-de-rele.html">Maré de Relé</a></h3><p>Durante noventa segundos, sinais de retorno chegam à órbita antes de serem enviados.</p></div></article><article class="record-row"><div><span class="file-id">VIE-T00 · Locais</span>
+    <h3><a href="../resultados/Terra.html">Terra</a></h3><p>Um pequeno registro sobre o mundo abandonado após o evento nuclear.</p></div></article></div></section></div></main>
+<footer class="foot"><div class="foot-inner">
+    <span>SINTECH V1.0 / RPG</span><span><a href="../cronologia.html">[CRONOLOGIA]</a> <a href="../index.html">[TERMINAL]</a></span>
+    </div></footer></div>
+</body></html>
