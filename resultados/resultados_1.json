@@ -1,182 +1,309 @@
 [
   {
-    "name": "Sophia Drakos.html",
-    "aliases": ["Sophia Drakos", "Drakos"]
+    "name": "236455.html",
+    "aliases": [
+      "fragmento 236455",
+      "236455"
+    ]
   },
   {
     "name": "973.html",
-    "aliases": ["973"]
-  },
-  {
-    "name": "Sophia Drakos.html",
-    "aliases": ["Sophia Drakos", "Drakos"]
-  },
-  {
-    "name": "236455.html",
-    "aliases": ["236455"]
+    "aliases": [
+      "973",
+      "fragmentos"
+    ]
   },
   {
     "name": "admin.html",
-    "aliases": ["admin", "Admin"]
+    "aliases": [
+      "administrador",
+      "login",
+      "admin"
+    ]
   },
   {
     "name": "alicia.html",
-    "aliases": ["A.L.I.C.IA", "ALICIA"]
+    "aliases": [
+      "A.L.I.C.IA",
+      "ALICIA"
+    ]
   },
   {
     "name": "Andares Restritos.html",
-    "aliases": ["Andares Restritos"]
+    "aliases": [
+      "andares restritos"
+    ]
   },
   {
     "name": "ASTRA.html",
-    "aliases": ["ASTRA", "A.S.T.R.A"]
+    "aliases": [
+      "ASTRA",
+      "A.S.T.R.A"
+    ]
   },
   {
-    "name": "BGC.html",
-    "aliases": ["BGC", "BioGenesis Corp"]
-  },
-  {
-    "name": "brayfog.html",
-    "aliases": ["Brayfog", "brayfog"]
-  },
-  {
-    "name": "cenitonu.html",
-    "aliases": ["cenitonu", "Cenitonu"]
-  },
-  {
-    "name": "cherry.html",
-    "aliases": ["cherry", "Cherry"]
-  },
-  {
-    "name": "Cidade Voadora.html",
-    "aliases": ["Cidade Voadora", "cidade voadora"]
-  },
-  {
-    "name": "cidades.html",
-    "aliases": ["cidades", "Cidades"]
-  },
-  {
-    "name": "cmd.html",
-    "aliases": ["cmd", "CMD"]
-  },
-  {
-    "name": "deadkyy.html",
-    "aliases": ["DeadKyy", "deadkyy"]
-  },
-  {
-    "name": "Desmond Casanova.html",
-    "aliases": ["Desmond Casanova", "desmond casanova"]
-  },
-  {
-    "name": "discord.html",
-    "aliases": ["Discord", "discord"]
-  },
-  {
-    "name": "eden.html",
-    "aliases": ["Eden", "eden"]
-  },
-  {
-    "name": "Evelynn Blackwell.html",
-    "aliases": ["Evelynn Blackwell", "evelynn blackwell"]
-  },
-  {
-    "name": "Família Blackwell.html",
-    "aliases": ["Família Blackwell", "Familia Blackwell"]
-  },
-  {
-    "name": "Família Casanova.html",
-    "aliases": ["Família Casanova", "Familia Casanova"]
-  },
-  {
-    "name": "Game of Thrones.html",
-    "aliases": ["Game of Thrones", "Azryhal"]
-  },
-  {
-    "name": "Guardião.html",
-    "aliases": ["Guardião", "Guardiao"]
-  },
-  {
-    "name": "jnpw.html",
-    "aliases": ["jnpw", "Jnpw"]
-  },
-  {
-    "name": "Lilith Casanova.html",
-    "aliases": ["Lilith Casanova", "Lilith"]
-  },
-  {
-    "name": "mapa.html",
-    "aliases": ["mapa", "Mapa"]
-  },
-  {
-    "name": "Nexus 9.html",
-    "aliases": ["Nexus 9", "Nexus9"]
-  },
-  {
-    "name": "predificio.html",
-    "aliases": ["Predificio", "predificio"]
-  },
-  {
-    "name": "Primeiro Andar.html",
-    "aliases": ["Primeiro Andar", "primeiro andar"]
-  },
-  {
-    "name": "Projeto Viena.html",
-    "aliases": ["Projeto Viena", "VIENA"]
-  },
-  {
-    "name": "Quarta Porta.html",
-    "aliases": ["Quarta Porta", "quarta porta"]
-  },
-  {
-    "name": "raysodoh.html",
-    "aliases": ["raysodoh"]
-  },
-  {
-    "name": "Terra",
-    "aliases": ["Terra", "terra"]
-  },
-  {
-    "name": "UCRs.html",
-    "aliases": ["UCRs", "Unconfirmed Contact Reports"]
-  },
-  {
-    "name": "Sincronia Mecanica.html",
-    "aliases": ["Sincronia Mecânica", "Sincronia Mecanica"]
-  },
-  {
-    "name": "Urna Vazia.html",
-    "aliases": ["Urna Vazia"]
+    "name": "Astragaar.html",
+    "aliases": [
+      "perfil astragaar"
+    ]
   },
   {
     "name": "BASTIÃO SUBLIME.html",
-    "aliases": ["Bastião Sublime", "Bastiao Sublime"]
+    "aliases": [
+      "Bastiao Sublime",
+      "orondis"
+    ]
   },
   {
-    "name": "arquivo2.html",
-    "aliases": ["alias3", "alias4"]
+    "name": "BGC.html",
+    "aliases": [
+      "BGC",
+      "BioGenesis Corp"
+    ]
   },
   {
-    "name": "arquivo1.html",
-    "aliases": ["alias1", "alias2"]
+    "name": "brayfog.html",
+    "aliases": [
+      "Brayfog"
+    ]
   },
   {
-    "name": "arquivo2.html",
-    "aliases": ["alias3", "alias4"]
+    "name": "cenitonu.html",
+    "aliases": [
+      "cenitonu"
+    ]
   },
   {
-    "name": "arquivo1.html",
-    "aliases": ["alias1", "alias2"]
+    "name": "cherry.html",
+    "aliases": [
+      "Cherry"
+    ]
   },
   {
-    "name": "arquivo2.html",
-    "aliases": ["alias3", "alias4"]
+    "name": "Cidade Voadora.html",
+    "aliases": [
+      "Cidade Voadora"
+    ]
   },
   {
-    "name": "arquivo1.html",
-    "aliases": ["alias1", "alias2"]
+    "name": "cidades.html",
+    "aliases": [
+      "cidades",
+      "25 cidades"
+    ]
   },
   {
-    "name": "arquivo2.html",
-    "aliases": ["alias3", "alias4"]
+    "name": "cmd.html",
+    "aliases": [
+      "cmd",
+      "console",
+      "terminal de comandos"
+    ]
+  },
+  {
+    "name": "deadkyy.html",
+    "aliases": [
+      "DeadKyy",
+      "Cogito Ergo Sum",
+      "Projeto D"
+    ]
+  },
+  {
+    "name": "Desmond Casanova.html",
+    "aliases": [
+      "Desmond",
+      "Desmond Casanova"
+    ]
+  },
+  {
+    "name": "discord.html",
+    "aliases": [
+      "Discord"
+    ]
+  },
+  {
+    "name": "eden.html",
+    "aliases": [
+      "Eden"
+    ]
+  },
+  {
+    "name": "Evelynn Blackwell.html",
+    "aliases": [
+      "Evelynn",
+      "Evelynn Blackwell"
+    ]
+  },
+  {
+    "name": "Família Blackwell.html",
+    "aliases": [
+      "Familia Blackwell",
+      "Blackwell"
+    ]
+  },
+  {
+    "name": "Família Casanova.html",
+    "aliases": [
+      "Familia Casanova",
+      "Casanova"
+    ]
+  },
+  {
+    "name": "Game of Thrones.html",
+    "aliases": [
+      "Game of Thrones",
+      "Azryhal",
+      "Azyrhal"
+    ]
+  },
+  {
+    "name": "Genesis.html",
+    "aliases": [
+      "Genesis",
+      "Gênesis",
+      "genesis068602"
+    ]
+  },
+  {
+    "name": "Guardião.html",
+    "aliases": [
+      "Guardiao",
+      "piloto"
+    ]
+  },
+  {
+    "name": "jnpw.html",
+    "aliases": [
+      "jnpw"
+    ]
+  },
+  {
+    "name": "Lilith Casanova.html",
+    "aliases": [
+      "Lilith",
+      "Lilith Casanova"
+    ]
+  },
+  {
+    "name": "mapa.html",
+    "aliases": [
+      "mapa",
+      "mapa da nave",
+      "engenharia"
+    ]
+  },
+  {
+    "name": "New Eden.html",
+    "aliases": [
+      "Nova Eden",
+      "New Eden",
+      "cidade-nave"
+    ]
+  },
+  {
+    "name": "Nexus 9.html",
+    "aliases": [
+      "Nexus",
+      "Nexus9",
+      "Nexus 9"
+    ]
+  },
+  {
+    "name": "nm978.html",
+    "aliases": [
+      "nm978"
+    ]
+  },
+  {
+    "name": "nmrrmc.html",
+    "aliases": [
+      "nmrrmc"
+    ]
+  },
+  {
+    "name": "predificio.html",
+    "aliases": [
+      "predificio"
+    ]
+  },
+  {
+    "name": "Priest of Baal.html",
+    "aliases": [
+      "priestofbaal"
+    ]
+  },
+  {
+    "name": "Priest of Klinn.html",
+    "aliases": [
+      "priestofklinn"
+    ]
+  },
+  {
+    "name": "Primeiro Andar.html",
+    "aliases": [
+      "Primeiro Andar"
+    ]
+  },
+  {
+    "name": "Projeto Viena.html",
+    "aliases": [
+      "Viena",
+      "New Heaven",
+      "Projeto Viena"
+    ]
+  },
+  {
+    "name": "Quarta Porta.html",
+    "aliases": [
+      "ÓDIO",
+      "quarta porta"
+    ]
+  },
+  {
+    "name": "raysodoh.html",
+    "aliases": [
+      "raysodoh"
+    ]
+  },
+  {
+    "name": "Sincronia Mecanica.html",
+    "aliases": [
+      "Sincronia Mecanica"
+    ]
+  },
+  {
+    "name": "Sophia Drakos.html",
+    "aliases": [
+      "Drakos",
+      "Sophia Drakos"
+    ]
+  },
+  {
+    "name": "Terra.html",
+    "aliases": [
+      "planeta terra",
+      "Terra"
+    ]
+  },
+  {
+    "name": "UCRs.html",
+    "aliases": [
+      "UCR",
+      "Unconfirmed Contact Reports",
+      "UCRs"
+    ]
+  },
+  {
+    "name": "Urna Vazia.html",
+    "aliases": [
+      "Urna Vazia",
+      "Juamish"
+    ]
+  },
+  {
+    "name": "zcno.html",
+    "aliases": [
+      "zcno"
+    ]
   }
 ]

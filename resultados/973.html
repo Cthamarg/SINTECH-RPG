@@ -1,137 +1,26 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fragmentos do Passado</title>
-  <style>
-    /* ===== Reset básico ===== */
-    html, body {
-      margin: 0;
-      padding: 0;
-      height: 100%;
-      background-color: #000;
-      color: #cc0000; /* Vermelho para texto */
-      font-family: 'VT323', 'Courier New', monospace;
-      overflow: hidden; /* Evita rolagem padrão */
-    }
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Uma despedida carrega lembranças de Alxy, Genesis e Mayer."><meta name="theme-color" content="#0d0505">
+<title>Fragmentos do Passado · SINTECH</title><link rel="icon" href="../assets/icone.png">
+<link rel="stylesheet" href="../assets/sintech.css"><script src="../assets/sintech.js" defer></script>
+</head><body data-root="../">
+<canvas class="crt-rain" data-rain aria-hidden="true"></canvas>
+<div class="machine"><a class="skip" href="#principal">Ir para o conteúdo</a>
+    <header class="top"><div class="machine-bar"><a href="../index.html">SINTECH / INFRANET</a><span>TTY-01 <b>■</b> ONLINE</span></div>
+    <nav class="nav" aria-label="Principal"><span aria-hidden="true">C:\SINTECH&gt;</span><a aria-label="Terminal" href="../index.html">[C:\]</a><a aria-label="Arquivos" href="../arquivo.html" aria-current="page">[DIR]</a><a aria-label="Atlas" href="../atlas.html">[ATLAS]</a><a aria-label="Investigações" href="../investigacoes.html">[CASOS]</a><a aria-label="Caderno" href="../caderno.html">[LOG]</a></nav></header>
+<main id="principal"><section class="subhero"><div class="wrap"><div class="breadcrumbs"><a href="../arquivo.html">[..] Arquivos</a></div>
+    <p class="command-line"><span class="prompt">C:\SINTECH&gt;</span> TYPE LEG-973</p>
+    <p class="eyebrow">LEG-973 / Documentos</p><h1>Fragmentos do Passado</h1><p>Uma despedida carrega lembranças de Alxy, Genesis e Mayer.</p>
+    </div></section><div class="wrap section"><div class="main-grid"><article class="article">
 
-    /* ===== Chuva estilo Matrix ===== */
-    #matrix-canvas {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 1; /* Fica atrás do terminal */
-      pointer-events: none;
-    }
+  
+  
 
-    /* ===== Scanlines ===== */
-    .scanlines {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 2;
-      pointer-events: none;
-      background: repeating-linear-gradient(
-        to bottom,
-        rgba(255, 0, 0, 0.02) 0px,
-        rgba(0, 0, 0, 0.15) 2px,
-        transparent 4px
-      );
-      animation: scrollScanlines 8s linear infinite;
-    }
+  
+  <div></div>
 
-    @keyframes scrollScanlines {
-      0% { background-position: 0 0; }
-      100% { background-position: 0 100%; }
-    }
-
-    /* ===== Contêiner do terminal ===== */
-    #terminal {
-      position: relative;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 90%;
-      max-width: 800px;
-      max-height: 85%;
-      background: rgba(37, 0, 0, 0.8); /* Fundo vermelho escuro translúcido */
-      color: #cc0000; 
-      box-shadow: 0 0 20px #cc0000;
-      border: 2px solid #cc0000;
-      padding: 20px;
-      overflow-y: auto; /* Permitir rolagem interna */
-      z-index: 3; /* Fica acima do canvas e das scanlines */
-      animation: glitch-border 2.5s infinite; /* Animação de borda */
-    }
-
-    @keyframes glitch-border {
-      0%, 70% { box-shadow: 0 0 25px #cc0000; }
-      30% { box-shadow: 0 0 10px #cc0000, 0 0 10px #900 inset; }
-      50% { box-shadow: 0 0 25px #ff0000; }
-    }
-
-    /* ===== Barra de rolagem estilizada ===== */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #1a0000;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #cc0000;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #ff4d4d;
-    }
-
-    /* ===== Texto interno ===== */
-    p {
-      text-align: justify;
-      margin-bottom: 1em;
-      line-height: 1.5;
-    }
-
-    /* Destaque centralizado */
-    .highlight {
-      color: #ff4d4d;
-      font-weight: bold;
-      text-align: center;
-    }
-
-    /* ===== Cursor piscante ===== */
-    .blink {
-      animation: blink-animation 1s step-end infinite;
-      text-align: center;
-    }
-    @keyframes blink-animation {
-      0%, 100% { opacity: 1.0; }
-      50% { opacity: 0.0; }
-    }
-
-    /* Responsividade */
-    @media (max-width: 600px) {
-      #terminal {
-        width: 95%;
-        height: 90%;
-      }
-    }
-  </style>
-</head>
-<body>
-
-  <!-- Canvas com chuva estilo Matrix -->
-  <canvas id="matrix-canvas"></canvas>
-
-  <!-- Scanlines -->
-  <div class="scanlines"></div>
-
-  <!-- Terminal -->
+  
   <div id="terminal">
     <p>
       A jornada deste projeto sombrio parece ter trilhado seu caminho, deixando para trás fragmentos de criatividade e esforço entrelaçados com as almas de Alxy, Genesis e Mayer. Cada nome carrega consigo lembranças de noites insones, onde a escuridão da noite se misturava com a intensidade de nossos pensamentos, moldando algo que parecia mais grandioso do que nós mesmos.
@@ -163,47 +52,20 @@
     <p>
       Com um coração pesado, mas cheio de votos calorosos, eu digo adeus, sabendo que o destino nos separou para sempre, mas que o brilho do futuro continua aceso para vocês.
     </p>
-    <p class="highlight">cogito, ergo sum</p>
+    <p>cogito, ergo sum</p>
   </div>
 
-  <!-- Cursor piscante -->
-  <p class="blink">_</p>
+  
+  <p>_</p>
 
-  <script>
-    /* ===== Canvas para chuva estilo Matrix ===== */
-    const canvas = document.getElementById('matrix-canvas');
-    const ctx = canvas.getContext('2d');
-
-    // Ajustar tamanho do canvas
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-
-    const characters = '0123456789ABCDEF';
-    const fontSize = 16; // Tamanho da fonte
-    const drops = Array(Math.floor(window.innerWidth / fontSize)).fill(0);
-
-    function drawMatrix() {
-      ctx.fillStyle = 'rgba(0, 0, 0, 0.1)'; // Fundo translúcido
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      ctx.fillStyle = 'rgba(204, 0, 0, 0.7)'; // Vermelho semitransparente
-      ctx.font = fontSize + 'px VT323';
-
-      drops.forEach((y, index) => {
-        const text = characters.charAt(Math.floor(Math.random() * characters.length));
-        const x = index * fontSize;
-        ctx.fillText(text, x, y);
-
-        drops[index] = y > canvas.height ? 0 : y + fontSize;
-      });
-
-      requestAnimationFrame(drawMatrix);
-    }
-    drawMatrix();
-  </script>
-</body>
-</html>
+  
+</article><aside class="side" aria-label="Dados do registro"><div class="side-box"><span class="file-id">LEG-973</span><h2>Ficha do arquivo</h2>
+    <dl><div><dt>Categoria</dt><dd>Documentos</dd></div><div><dt>Região</dt><dd>Demonlarium</dd></div>
+    <div><dt>Origem</dt><dd>Acervo original</dd></div></dl><button type="button" class="save" data-save="fragmentos-973" aria-pressed="false">Guardar no caderno</button></div></aside></div><section class="related"><h2>Arquivos relacionados</h2><div class="record-list"><article class="record-row"><div><span class="file-id">AST-068602 · Pessoas</span>
+    <h3><a href="../resultados/Genesis.html">Agente Gênesis</a></h3><p>Perfil lacrado de Gênesis, com um único nome de código legível.</p></div></article><article class="record-row"><div><span class="file-id">DEM-973 · Sistemas</span>
+    <h3><a href="../resultados_site2/Cronometro.html">Cronômetro 973</a></h3><p>Uma contagem de longa duração preservada ao lado de um registro de vídeo.</p></div></article><article class="record-row"><div><span class="file-id">DEM-101 · Sistemas</span>
+    <h3><a href="../resultados_site2/REDE%20ALICIA.html">Rede A.L.I.C.IA</a></h3><p>Comunicações, documentos e diários do Demonlarium em um arquivo associado.</p></div></article></div></section></div></main>
+<footer class="foot"><div class="foot-inner">
+    <span>SINTECH V1.0 / RPG</span><span><a href="../cronologia.html">[CRONOLOGIA]</a> <a href="../index.html">[TERMINAL]</a></span>
+    </div></footer></div>
+</body></html>

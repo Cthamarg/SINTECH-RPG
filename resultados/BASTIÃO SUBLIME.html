@@ -1,183 +1,28 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>ORDEM DO BASTIÃO SUBLIME</title>
-  <!-- Fonte estilo retrô/terminal -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
-    rel="stylesheet"
-  />
-  <style>
-    /* RESET */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A facção de Orondis Garran disputa o futuro dos conveses inferiores."><meta name="theme-color" content="#0d0505">
+<title>Ordem do Bastião Sublime · SINTECH</title><link rel="icon" href="../assets/icone.png">
+<link rel="stylesheet" href="../assets/sintech.css"><script src="../assets/sintech.js" defer></script>
+</head><body data-root="../">
+<canvas class="crt-rain" data-rain aria-hidden="true"></canvas>
+<div class="machine"><a class="skip" href="#principal">Ir para o conteúdo</a>
+    <header class="top"><div class="machine-bar"><a href="../index.html">SINTECH / INFRANET</a><span>TTY-01 <b>■</b> ONLINE</span></div>
+    <nav class="nav" aria-label="Principal"><span aria-hidden="true">C:\SINTECH&gt;</span><a aria-label="Terminal" href="../index.html">[C:\]</a><a aria-label="Arquivos" href="../arquivo.html" aria-current="page">[DIR]</a><a aria-label="Atlas" href="../atlas.html">[ATLAS]</a><a aria-label="Investigações" href="../investigacoes.html">[CASOS]</a><a aria-label="Caderno" href="../caderno.html">[LOG]</a></nav></header>
+<main id="principal"><section class="subhero"><div class="wrap"><div class="breadcrumbs"><a href="../arquivo.html">[..] Arquivos</a></div>
+    <p class="command-line"><span class="prompt">C:\SINTECH&gt;</span> TYPE EDE-F01</p>
+    <p class="eyebrow">EDE-F01 / Facções</p><h1>Ordem do Bastião Sublime</h1><p>A facção de Orondis Garran disputa o futuro dos conveses inferiores.</p>
+    </div></section><div class="wrap section"><div class="main-grid"><article class="article">
+  
+  
 
-    /* Para ocupar 100% da tela */
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden; /* Rolagem apenas no terminal */
-      font-family: 'VT323', monospace;
-      background: #000;
-      color: #cc0000;
-      position: relative;
-    }
+  
+  <div></div>
 
-    /* Canvas da chuva estilo "Matrix hacking" */
-    #matrix-canvas {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 1; /* Fica no fundo */
-      pointer-events: none; /* Permite interação com o terminal */
-    }
-
-    /* Scanlines sobre toda a tela */
-    .scanlines {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 2; 
-      pointer-events: none;
-      background: repeating-linear-gradient(
-        to bottom,
-        rgba(255, 0, 0, 0.02) 0px,
-        rgba(0, 0, 0, 0.15) 2px,
-        transparent 4px
-      );
-      animation: scrollScanlines 8s linear infinite;
-    }
-    @keyframes scrollScanlines {
-      0% { background-position: 0 0; }
-      100% { background-position: 0 100%; }
-    }
-
-    /* Terminal container */
-    #terminal {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle, rgba(37,0,0,0.7) 20%, rgba(6,0,0,0.7) 90%);
-      z-index: 3; /* Acima do canvas */
-      overflow-y: auto;
-      scroll-behavior: smooth;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      animation: glitch-border 2.5s infinite;
-    }
-
-    /* Personalização da barra de rolagem */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #1a0000;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #cc0000;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #ff4d4d;
-    }
-
-    /* Animação de borda glitch */
-    @keyframes glitch-border {
-      0%, 70% { box-shadow: 0 0 25px #cc0000; }
-      30% { box-shadow: 0 0 10px #cc0000, 0 0 10px #900 inset; }
-      50% { box-shadow: 0 0 25px #ff0000; }
-    }
-
-    /* Conteúdo centralizado */
-    .terminal-content {
-      background-color: rgba(20, 0, 0, 0.65);
-      box-shadow: 0 0 30px #cc0000;
-      width: 90%;
-      max-width: 1000px;
-      padding: 30px;
-      animation: flickerAnim 6s infinite;
-      text-align: left;
-      margin: 40px 0;
-    }
-
-    @keyframes flickerAnim {
-      0%, 6%, 18%, 70%, 100% { opacity: 1; }
-      3%, 10%, 50%, 90% { opacity: 0.85; }
-    }
-
-    /* Títulos */
-    h1 {
-      font-size: 1.8em;
-      color: #ff3b3b;
-      text-align: center;
-      text-shadow: 0 0 4px #cc0000;
-      margin-bottom: 15px;
-    }
-
-    h2 {
-      font-size: 1.4em;
-      color: #ff4d4d;
-      text-shadow: 0 0 4px #cc0000;
-      margin: 20px 0 10px;
-    }
-
-    /* Parágrafos e listas */
-    p {
-      margin-bottom: 12px;
-      line-height: 1.5em;
-    }
-
-    ul {
-      margin-left: 30px;
-      margin-bottom: 20px;
-    }
-
-    ul li {
-      padding: 5px 0;
-    }
-
-    /* Rodapé ou Prompt */
-    #prompt {
-      color: #ff1a1a;
-      margin-top: 20px;
-      text-align: center;
-      text-shadow: 0 0 6px #cc0000;
-    }
-
-    /* Responsividade */
-    @media (max-width: 600px) {
-      .terminal-content {
-        padding: 20px;
-        font-size: 0.95em;
-      }
-      h1 { font-size: 1.4em; }
-      h2 { font-size: 1.2em; }
-    }
-  </style>
-</head>
-<body>
-  <!-- Canvas com chuva estilo Matrix -->
-  <canvas id="matrix-canvas"></canvas>
-
-  <!-- Scanlines -->
-  <div class="scanlines"></div>
-
-  <!-- Terminal -->
+  
   <div id="terminal">
-    <div class="terminal-content">
-      <h1>ORDEM DO BASTIÃO SUBLIME</h1>
+    <div>
+      <h2>ORDEM DO BASTIÃO SUBLIME</h2>
       <p><strong>Facção:</strong> Organização fascista que acredita na “salvação” pelo abandono do nível -5.</p>
       <p><strong>Líder:</strong> Portador Heráldico Orondis Garran, um orador carismático e impiedoso.</p>
 
@@ -223,44 +68,15 @@
     </div>
   </div>
 
-  <!-- Script da Chuva Matrix -->
-  <script>
-    const canvas = document.getElementById('matrix-canvas');
-    const ctx = canvas.getContext('2d');
-
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-
-    const characters = '0123456789ABCDEF';
-    const fontSize = 16;
-    let drops = [];
-
-    function initDrops() {
-      const columns = Math.floor(canvas.width / fontSize);
-      drops = Array(columns).fill(0);
-    }
-    initDrops();
-
-    function drawMatrix() {
-      ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      ctx.fillStyle = 'rgba(204, 0, 0, 0.7)';
-      ctx.font = fontSize + 'px VT323';
-
-      drops.forEach((y, x) => {
-        const text = characters.charAt(Math.floor(Math.random() * characters.length));
-        ctx.fillText(text, x * fontSize, y);
-        drops[x] = y > canvas.height ? 0 : y + fontSize;
-      });
-
-      requestAnimationFrame(drawMatrix);
-    }
-    drawMatrix();
-  </script>
-</body>
-</html>
+  
+  
+</article><aside class="side" aria-label="Dados do registro"><div class="side-box"><span class="file-id">EDE-F01</span><h2>Ficha do arquivo</h2>
+    <dl><div><dt>Categoria</dt><dd>Facções</dd></div><div><dt>Região</dt><dd>New Eden</dd></div>
+    <div><dt>Origem</dt><dd>Acervo original</dd></div></dl><button type="button" class="save" data-save="bastiao-sublime" aria-pressed="false">Guardar no caderno</button></div></aside></div><section class="related"><h2>Arquivos relacionados</h2><div class="record-list"><article class="record-row"><div><span class="file-id">EDE-F02 · Facções</span>
+    <h3><a href="../resultados/Urna%20Vazia.html">Conselho da Urna Vazia</a></h3><p>O grupo de Juamish Mão Vaga reúne sobreviventes do nível -5.</p></div></article><article class="record-row"><div><span class="file-id">EDE-035 · Documentos</span>
+    <h3><a href="../arquivos/carta-da-bancada.html">Carta da Bancada</a></h3><p>Um aviso interno da Sincronia contesta o erro de arquivamento com a Ordem do Bastião.</p></div></article><article class="record-row"><div><span class="file-id">EDE-094 · Facções</span>
+    <h3><a href="../arquivos/assembleia-da-junta.html">Assembleia da Junta</a></h3><p>Carregadores e reparadores tentam manter o convés aberto sem entregar sua administração às três potências.</p></div></article></div></section></div></main>
+<footer class="foot"><div class="foot-inner">
+    <span>SINTECH V1.0 / RPG</span><span><a href="../cronologia.html">[CRONOLOGIA]</a> <a href="../index.html">[TERMINAL]</a></span>
+    </div></footer></div>
+</body></html>

@@ -1,34 +1,173 @@
 [
-    {
-      "name": "973.html",
-      "aliases": ["BioGênese Corp", "Bio Gênese Corp"]
-    },
-    {
-      "name": "Astragaar1.html",
-      "aliases": ["Astragaar", "ASTRAGAAR"]
-    },
-    {
-        "name": "Convite.html",
-        "aliases": ["Convite"]
-      },
-      {
-        "name": "REDE ALICIA.html",
-        "aliases": ["REDE A.L.I.C.IA", "REDE ALICIA"]
-      },
-      {
-        "name": "NCM.html",
-        "aliases": ["NCM"]
-      },
-      {
-        "name": "NCM2.html",
-        "aliases": ["NCM2", "NCM 2"]
-      },
-      {
-        "name": "Convite.html",
-        "aliases": ["Convite"]
-      },
-      {
-        "name": "REDE ALICIA.html",
-        "aliases": ["REDE A.L.I.C.IA", "REDE ALICIA"]
-      }
-  ]
+  {
+    "name": "973.html",
+    "aliases": [
+      "BioGênese Corp",
+      "Bio Gênese Corp"
+    ]
+  },
+  {
+    "name": "Astragaar1.html",
+    "aliases": [
+      "Astragaar",
+      "Astragaar1"
+    ]
+  },
+  {
+    "name": "Convite.html",
+    "aliases": [
+      "Convite",
+      "Pandemonium"
+    ]
+  },
+  {
+    "name": "Cronometro.html",
+    "aliases": [
+      "Cronometro",
+      "contagem"
+    ]
+  },
+  {
+    "name": "NCM.html",
+    "aliases": [
+      "NCM",
+      "Crowell 1"
+    ]
+  },
+  {
+    "name": "NCM2.html",
+    "aliases": [
+      "NCM2",
+      "NCM 2",
+      "Crowell 2"
+    ]
+  },
+  {
+    "name": "REDE ALICIA.html",
+    "aliases": [
+      "REDE ALICIA",
+      "REDE A.L.I.C.IA",
+      "rede de comunicacao"
+    ]
+  },
+  {
+    "name": "RedLotus.html",
+    "aliases": [
+      "RedLotus",
+      "Red Lotus",
+      "A Evocação"
+    ]
+  },
+  {
+    "name": "Registro-Medico.html",
+    "aliases": [
+      "Registro-Medico",
+      "prontuario"
+    ]
+  },
+  {
+    "name": "Yanse1.html",
+    "aliases": [
+      "Yanse1",
+      "Yanse 1"
+    ]
+  },
+  {
+    "name": "Yanse2.html",
+    "aliases": [
+      "Yanse2",
+      "Yanse 2"
+    ]
+  },
+  {
+    "name": "Yanse3.html",
+    "aliases": [
+      "Yanse3",
+      "Yanse 3"
+    ]
+  },
+  {
+    "name": "Yanse4.html",
+    "aliases": [
+      "Yanse4",
+      "Yanse 4"
+    ]
+  },
+  {
+    "name": "Yanse5.html",
+    "aliases": [
+      "Yanse5",
+      "Yanse 5"
+    ]
+  },
+  {
+    "name": "Yanse6.html",
+    "aliases": [
+      "Yanse6",
+      "Yanse 6"
+    ]
+  },
+  {
+    "name": "Yanse7.html",
+    "aliases": [
+      "Yanse7",
+      "Yanse 7"
+    ]
+  },
+  {
+    "name": "Yanse8.html",
+    "aliases": [
+      "Yanse8",
+      "Yanse 8"
+    ]
+  },
+  {
+    "name": "Yanse9.html",
+    "aliases": [
+      "Yanse9",
+      "Yanse 9"
+    ]
+  },
+  {
+    "name": "Yanse10.html",
+    "aliases": [
+      "Yanse10",
+      "Yanse 10"
+    ]
+  },
+  {
+    "name": "Yanse11.html",
+    "aliases": [
+      "Yanse11",
+      "Yanse 11"
+    ]
+  },
+  {
+    "name": "Yanse12.html",
+    "aliases": [
+      "Yanse12",
+      "Yanse 12"
+    ]
+  },
+  {
+    "name": "Yanse13.html",
+    "aliases": [
+      "Yanse13",
+      "Yanse 13"
+    ]
+  },
+  {
+    "name": "Yanse14.html",
+    "aliases": [
+      "Yanse14",
+      "Yanse 14"
+    ]
+  },
+  {
+    "name": "Yanse15.html",
+    "aliases": [
+      "Yanse15",
+      "Yanse 15"
+    ]
+  }
+]
